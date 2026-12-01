@@ -1,0 +1,10 @@
+[package]
+name = "ip-info"
+version = "0.1.0"
+edition = "2021"
+description = "CLI tool to fetch IP address information from ip-api.com"
+license = "MIT"
+
+[[bin]]
+name = "ip-info"
+path = "src/main.rs"
